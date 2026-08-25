@@ -1,0 +1,12 @@
+[package]
+name = "droidcast-daemon"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Linux-side capture/encode/stream daemon for droid-cast"
+
+[dependencies]
+gstreamer = "0.22"
+anyhow = "1"
+log = "0.4"
+env_logger = "0.11"

@@ -1,0 +1,16 @@
+# Rust
+/daemon/target/
+**/*.rs.bk
+Cargo.lock
+
+# Android / Gradle
+/android/.gradle/
+/android/local.properties
+/android/.idea/
+/android/**/build/
+/android/captures/
+/android/.cxx/
+*.iml
+
+# Misc
+.DS_Store
